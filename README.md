@@ -9,6 +9,7 @@ Agent skills by [Omar Espinosa](https://www.omaralex.dev/skills/). Each one is a
 | [boated-ci](skills/boated-ci) | Turns a GitHub Actions CI with one VM per job into one heavy job per PR run, for runner providers that bill or cap per machine start (Boat and similar). |
 | [choose-ade](skills/choose-ade) | Chooses or streamlines an Agentic Development Environment (T3 Code, Orca, Herdr, Zeron, or Bare CLI) using verified ADEMark tradeoffs and a less-is-more workflow diagnostic. |
 | [choose-deploy-platform](skills/choose-deploy-platform) | Audits a repo to choose honestly between managed PaaS (Cloudflare, Netlify, Railway, Render, Fly.io, Cloud Run) and self-hosted VPS panels (Dokploy, Coolify), plus a Day-2 ops checklist. |
+| [choose-nextjs-or-vite](skills/choose-nextjs-or-vite) | Decides pragmatically between Next.js (SSR/RSC) and a lightweight React + Vite static SPA based on separate backends, login walls, SEO requirements, and production hosting costs. |
 | [compare-ai-subscriptions](skills/compare-ai-subscriptions) | Compares AI coding subscriptions (Claude, Google AI, ChatGPT/Codex, Cursor, Devin, OpenCode Go vs. direct API) by real API-priced value per dollar using verified Priors subsidy data. |
 | [context-cache-hygiene](skills/context-cache-hygiene) | Optimizes prompt-cache hits and `/compact` timing in coding agent sessions (warm cache vs stepping away), plus an instruction/MCP prefix audit. |
 | [hyperframes-shorts](skills/hyperframes-shorts) | Interviews you, then plans, builds and visually checks code-driven short videos (TikTok, Reels, Shorts) with HyperFrames: safe zones, word-synced captions, check and snapshot before rendering. |
@@ -22,6 +23,7 @@ npx skills add OmarAlex24/skills --skill boat-ci
 npx skills add OmarAlex24/skills --skill boated-ci
 npx skills add OmarAlex24/skills --skill choose-ade
 npx skills add OmarAlex24/skills --skill choose-deploy-platform
+npx skills add OmarAlex24/skills --skill choose-nextjs-or-vite
 npx skills add OmarAlex24/skills --skill compare-ai-subscriptions
 npx skills add OmarAlex24/skills --skill context-cache-hygiene
 npx skills add OmarAlex24/skills --skill hyperframes-shorts
