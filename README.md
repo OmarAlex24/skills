@@ -12,6 +12,7 @@ Agent skills by [Omar Espinosa](https://www.omaralex.dev/skills/). Each one is a
 | [choose-nextjs-or-vite](skills/choose-nextjs-or-vite) | Decides pragmatically between Next.js (SSR/RSC) and a lightweight React + Vite static SPA based on separate backends, login walls, SEO requirements, and production hosting costs. |
 | [compare-ai-subscriptions](skills/compare-ai-subscriptions) | Compares AI coding subscriptions (Claude, Google AI, ChatGPT/Codex, Cursor, Devin, OpenCode Go vs. direct API) by real API-priced value per dollar using verified Priors subsidy data. |
 | [context-cache-hygiene](skills/context-cache-hygiene) | Optimizes prompt-cache hits and `/compact` timing in coding agent sessions (warm cache vs stepping away), plus an instruction/MCP prefix audit. |
+| [design-audio-streaming](skills/design-audio-streaming) | Designs a Spotify-style audio streaming delivery architecture across 4 levels: object storage buckets + metadata-only DB, cached API + presigned URLs, Multi-CDN + HTTP Range chunks + prefetch, and encrypted/DRM playback. |
 | [hyperframes-shorts](skills/hyperframes-shorts) | Interviews you, then plans, builds and visually checks code-driven short videos (TikTok, Reels, Shorts) with HyperFrames: safe zones, word-synced captions, check and snapshot before rendering. |
 | [llm-memory-sizing](skills/llm-memory-sizing) | Calculates LLM weights, KV Cache, and memory-bandwidth speed ceilings (`tok/s`) across DDR5, unified memory, GDDR7, and HBM before buying hardware or renting GPUs. |
 
@@ -26,6 +27,7 @@ npx skills add OmarAlex24/skills --skill choose-deploy-platform
 npx skills add OmarAlex24/skills --skill choose-nextjs-or-vite
 npx skills add OmarAlex24/skills --skill compare-ai-subscriptions
 npx skills add OmarAlex24/skills --skill context-cache-hygiene
+npx skills add OmarAlex24/skills --skill design-audio-streaming
 npx skills add OmarAlex24/skills --skill hyperframes-shorts
 npx skills add OmarAlex24/skills --skill llm-memory-sizing
 ```
