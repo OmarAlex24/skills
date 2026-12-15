@@ -15,6 +15,7 @@ Agent skills by [Omar Espinosa](https://www.omaralex.dev/skills/). Each one is a
 | [context-cache-hygiene](skills/context-cache-hygiene) | Optimizes prompt-cache hits and `/compact` timing in coding agent sessions (warm cache vs stepping away), plus an instruction/MCP prefix audit. |
 | [design-audio-streaming](skills/design-audio-streaming) | Designs a Spotify-style audio streaming delivery architecture across 4 levels: object storage buckets + metadata-only DB, cached API + presigned URLs, Multi-CDN + HTTP Range chunks + prefetch, and encrypted/DRM playback. |
 | [design-music-recommendations](skills/design-music-recommendations) | Designs a Spotify-style music recommendation system across 4 levels: implicit behavioral events + 30 s play rule into an async queue, collaborative filtering + playlist-title NLP context, audio analysis for Cold Start, and catalog licensing reality. |
+| [evaluar-servicios-en-postgres](skills/evaluar-servicios-en-postgres) | Reviews a shop’s PostgreSQL catalog, text and vector search, and job queue. Compares JSONB with typed tables and checks when a read replica would help. |
 | [hyperframes-shorts](skills/hyperframes-shorts) | Interviews you, then plans, builds and visually checks code-driven short videos (TikTok, Reels, Shorts) with HyperFrames: safe zones, word-synced captions, check and snapshot before rendering. |
 | [llm-memory-sizing](skills/llm-memory-sizing) | Calculates LLM weights, KV Cache, and memory-bandwidth speed ceilings (`tok/s`) across DDR5, unified memory, GDDR7, and HBM before buying hardware or renting GPUs. |
 
@@ -32,6 +33,7 @@ npx skills add OmarAlex24/skills --skill compare-ai-subscriptions
 npx skills add OmarAlex24/skills --skill context-cache-hygiene
 npx skills add OmarAlex24/skills --skill design-audio-streaming
 npx skills add OmarAlex24/skills --skill design-music-recommendations
+npx skills add OmarAlex24/skills --skill evaluar-servicios-en-postgres
 npx skills add OmarAlex24/skills --skill hyperframes-shorts
 npx skills add OmarAlex24/skills --skill llm-memory-sizing
 ```
