@@ -13,6 +13,7 @@ Agent skills by [Omar Espinosa](https://www.omaralex.dev/skills/). Each one is a
 | [choose-nextjs-or-vite](skills/choose-nextjs-or-vite) | Decides pragmatically between Next.js (SSR/RSC) and a lightweight React + Vite static SPA based on separate backends, login walls, SEO requirements, and production hosting costs. |
 | [compare-ai-subscriptions](skills/compare-ai-subscriptions) | Compares AI coding subscriptions (Claude, Google AI, ChatGPT/Codex, Cursor, Devin, OpenCode Go vs. direct API) by real API-priced value per dollar using verified Priors subsidy data. |
 | [context-cache-hygiene](skills/context-cache-hygiene) | Optimizes prompt-cache hits and `/compact` timing in coding agent sessions (warm cache vs stepping away), plus an instruction/MCP prefix audit. |
+| [cuando-usar-opus](skills/cuando-usar-opus) | Decides when a task deserves Claude Opus 5.6 and at which effort level, how to brief an agent so it tests and fixes its own work, when to split it across subagents, and what it costs. |
 | [design-audio-streaming](skills/design-audio-streaming) | Designs a Spotify-style audio streaming delivery architecture across 4 levels: object storage buckets + metadata-only DB, cached API + presigned URLs, Multi-CDN + HTTP Range chunks + prefetch, and encrypted/DRM playback. |
 | [design-music-recommendations](skills/design-music-recommendations) | Designs a Spotify-style music recommendation system across 4 levels: implicit behavioral events + 30 s play rule into an async queue, collaborative filtering + playlist-title NLP context, audio analysis for Cold Start, and catalog licensing reality. |
 | [evaluar-servicios-en-postgres](skills/evaluar-servicios-en-postgres) | Reviews a shop’s PostgreSQL catalog, text and vector search, and job queue. Compares JSONB with typed tables and checks when a read replica would help. |
@@ -31,6 +32,7 @@ npx skills add OmarAlex24/skills --skill choose-deploy-platform
 npx skills add OmarAlex24/skills --skill choose-nextjs-or-vite
 npx skills add OmarAlex24/skills --skill compare-ai-subscriptions
 npx skills add OmarAlex24/skills --skill context-cache-hygiene
+npx skills add OmarAlex24/skills --skill cuando-usar-opus
 npx skills add OmarAlex24/skills --skill design-audio-streaming
 npx skills add OmarAlex24/skills --skill design-music-recommendations
 npx skills add OmarAlex24/skills --skill evaluar-servicios-en-postgres
