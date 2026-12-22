@@ -12,6 +12,7 @@ Agent skills by [Omar Espinosa](https://www.omaralex.dev/skills/). Each one is a
 | [choose-ade](skills/choose-ade) | Chooses or streamlines an Agentic Development Environment (T3 Code, Orca, Herdr, Zeron, or Bare CLI) using verified ADEMark tradeoffs and a less-is-more workflow diagnostic. |
 | [choose-deploy-platform](skills/choose-deploy-platform) | Audits a repo to choose honestly between managed PaaS (Cloudflare, Netlify, Railway, Render, Fly.io, Cloud Run) and self-hosted VPS panels (Dokploy, Coolify), plus a Day-2 ops checklist. |
 | [choose-nextjs-or-vite](skills/choose-nextjs-or-vite) | Decides pragmatically between Next.js (SSR/RSC) and a lightweight React + Vite static SPA based on separate backends, login walls, SEO requirements, and production hosting costs. |
+| [ci-sin-fila](skills/ci-sin-fila) | Finds out whether a slow GitHub Actions CI is doing long work or waiting in a queue, then fixes the right thing: skip what the change does not touch, cache installs, cancel stale runs, and merge small jobs. |
 | [compare-ai-subscriptions](skills/compare-ai-subscriptions) | Compares AI coding subscriptions (Claude, Google AI, ChatGPT/Codex, Cursor, Devin, OpenCode Go vs. direct API) by real API-priced value per dollar using verified Priors subsidy data. |
 | [context-cache-hygiene](skills/context-cache-hygiene) | Optimizes prompt-cache hits and `/compact` timing in coding agent sessions (warm cache vs stepping away), plus an instruction/MCP prefix audit. |
 | [cuando-usar-astra](skills/cuando-usar-astra) | Chooses between GPT-6.2 Sol and GPT-6.3 Astra for a coding task, turns a sketch into a tested screen, and estimates the API cost. |
@@ -38,6 +39,7 @@ npx skills add OmarAlex24/skills --skill cdn-backend-audit
 npx skills add OmarAlex24/skills --skill choose-ade
 npx skills add OmarAlex24/skills --skill choose-deploy-platform
 npx skills add OmarAlex24/skills --skill choose-nextjs-or-vite
+npx skills add OmarAlex24/skills --skill ci-sin-fila
 npx skills add OmarAlex24/skills --skill compare-ai-subscriptions
 npx skills add OmarAlex24/skills --skill context-cache-hygiene
 npx skills add OmarAlex24/skills --skill cuando-usar-astra
