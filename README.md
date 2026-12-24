@@ -22,6 +22,7 @@ Agent skills by [Omar Espinosa](https://www.omaralex.dev/skills/). Each one is a
 | [design-music-recommendations](skills/design-music-recommendations) | Designs a Spotify-style music recommendation system across 4 levels: implicit behavioral events + 30 s play rule into an async queue, collaborative filtering + playlist-title NLP context, audio analysis for Cold Start, and catalog licensing reality. |
 | [design-netflix-open-connect-cdn](skills/design-netflix-open-connect-cdn) | Explains how Netflix delivers video through its own CDN (Open Connect): AWS control plane, edge servers inside ISPs, steering, overnight pre-positioning, and what happens when a server fails. |
 | [design-netflix-video-pipeline](skills/design-netflix-video-pipeline) | Explains how Netflix stores, encodes, adapts, and protects a video: object storage, chunked encoding, adaptive bitrate, separate audio and subtitle tracks, and hardware-backed DRM. |
+| [elegir-esfuerzo](skills/elegir-esfuerzo) | Picks the effort level (low to max) for a Claude coding task and measures on your own repo whether a higher level changes the result, the time, and the cost. |
 | [evaluar-servicios-en-postgres](skills/evaluar-servicios-en-postgres) | Reviews a shop’s PostgreSQL catalog, text and vector search, and job queue. Compares JSONB with typed tables and checks when a read replica would help. |
 | [explain-p-vs-np](skills/explain-p-vs-np) | Explains P vs NP in plain language, why everyday encryption depends on it, and what did and did not happen in December 2026. |
 | [hyperframes-shorts](skills/hyperframes-shorts) | Interviews you, then plans, builds and visually checks code-driven short videos (TikTok, Reels, Shorts) with HyperFrames: safe zones, word-synced captions, check and snapshot before rendering. |
@@ -49,6 +50,7 @@ npx skills add OmarAlex24/skills --skill design-audio-streaming
 npx skills add OmarAlex24/skills --skill design-music-recommendations
 npx skills add OmarAlex24/skills --skill design-netflix-open-connect-cdn
 npx skills add OmarAlex24/skills --skill design-netflix-video-pipeline
+npx skills add OmarAlex24/skills --skill elegir-esfuerzo
 npx skills add OmarAlex24/skills --skill evaluar-servicios-en-postgres
 npx skills add OmarAlex24/skills --skill explain-p-vs-np
 npx skills add OmarAlex24/skills --skill hyperframes-shorts
