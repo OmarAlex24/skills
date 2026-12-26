@@ -16,6 +16,7 @@ Agent skills by [Omar Espinosa](https://www.omaralex.dev/skills/). Each one is a
 | [compare-ai-subscriptions](skills/compare-ai-subscriptions) | Compares AI coding subscriptions (Claude, Google AI, ChatGPT/Codex, Cursor, Devin, OpenCode Go vs. direct API) by real API-priced value per dollar using verified Priors subsidy data. |
 | [context-cache-hygiene](skills/context-cache-hygiene) | Optimizes prompt-cache hits and `/compact` timing in coding agent sessions (warm cache vs stepping away), plus an instruction/MCP prefix audit. |
 | [cuando-usar-astra](skills/cuando-usar-astra) | Chooses between GPT-6.2 Sol and GPT-6.3 Astra for a coding task, turns a sketch into a tested screen, and estimates the API cost. |
+| [cuando-usar-helium](skills/cuando-usar-helium) | Decides when to use Gemini Helium (`gemini-helium`), picks the right thinking level (`minimal` to `xhigh`), compares verified API prices and Artificial Analysis `xhigh` results against Hydrogen and Neon, and splits work across parallel subagents. |
 | [cuando-usar-opus](skills/cuando-usar-opus) | Decides when a task deserves Claude Opus 5.6 and at which effort level, how to brief an agent so it tests and fixes its own work, when to split it across subagents, and what it costs. |
 | [cuando-usar-qwen-local](skills/cuando-usar-qwen-local) | Decides when a local model such as Qwen4-35B-A3B is enough, checks which quantization fits your memory, starts it with llama.cpp, and compares it with a frontier model on the same task. |
 | [design-audio-streaming](skills/design-audio-streaming) | Designs a Spotify-style audio streaming delivery architecture across 4 levels: object storage buckets + metadata-only DB, cached API + presigned URLs, Multi-CDN + HTTP Range chunks + prefetch, and encrypted/DRM playback. |
@@ -44,6 +45,7 @@ npx skills add OmarAlex24/skills --skill ci-sin-fila
 npx skills add OmarAlex24/skills --skill compare-ai-subscriptions
 npx skills add OmarAlex24/skills --skill context-cache-hygiene
 npx skills add OmarAlex24/skills --skill cuando-usar-astra
+npx skills add OmarAlex24/skills --skill cuando-usar-helium
 npx skills add OmarAlex24/skills --skill cuando-usar-opus
 npx skills add OmarAlex24/skills --skill cuando-usar-qwen-local
 npx skills add OmarAlex24/skills --skill design-audio-streaming
